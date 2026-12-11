@@ -1,0 +1,6 @@
+{
+  "name": "Ten Years in New York — Book Download",
+  "description": "Download the 300,000+ word ten-year first-person memoir written by Alex (March 9, 2016 to March 9, 2026) formatted to international book publishing standards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

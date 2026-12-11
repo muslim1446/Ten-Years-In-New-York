@@ -1,0 +1,117 @@
+=== PART 10 ===
+ROMAN: X
+TITLE: The Tenth Year
+AGE: Age Fifteen to Sixteen
+DATES: March 2025 – February 2026
+EPIGRAPH: “Every subway station between 96th and Chambers holds a different version of me—and now all of them are riding toward sixteen.”
+
+--- CHAPTER 109 ---
+PART: 10
+TITLE: Fifteen and the Final Notebook
+MONTH: March 2025
+YEAR: 2025
+MONTH_NUM: 3
+AGE: 15
+
+### March 3, 2025 — One Year to the Finish Line
+
+My birthday is still six days away, but the math has already started pressing against the walls of Apartment 4B like water rising in a bathtub. Dad sat at the Formica kitchen table this morning with his cold mug of Peet’s, squinting at the calendar he keeps pinned next to the refrigerator with a heavy brass magnet from the Strand Bookstore. He tapped the little square for March ninth with the yellow rubber eraser of a Ticonderoga number two pencil, looking over the top of his reading glasses at me with that slow, lopsided grin he has worn ever since I was small enough to sit on his shoulders and pull his ears like bicycle handlebars. 
+
+"Fifteen, Alex," he said, shaking his head and letting out a low whistle that rattled the steam off the radiator under the window. "Can you believe it? One single year away from the finish line you set for yourself when you were six years old with that first stack of black-and-white marble composition books."
+
+I stood by the sink rinsing out my oat milk glass, feeling the cool porcelain and listening to the familiar rumble of the M96 bus grinding its gears as it labored up the hill toward Broadway. It is weird to think about that six-year-old kid sitting cross-legged on the faded Persian rug in the living room, printing clumsy capital letters with a fat blue ink pen, swearing he would write down every single thing that ever happened to him until he turned sixteen. Back then, sixteen felt like an impossible, mythical country—the age of driving cars and staying out past midnight and having a life that belonged entirely to adults. Now that I am staring right down the barrel of it, the distance between then and now feels both terrifyingly short and impossibly dense, packed with every subway ride, every cross-country meet up in Van Cortlandt Park, and every quiet evening listening to Mom grade essays at the kitchen table while the steam from a pot of lentil soup fogs up the double-paned glass.
+
+"Mom says the final year is the one where everyone loses their mind," I said, leaning against the counter and looking down at the scuff marks on the linoleum that we have never quite managed to mop away. 
+
+"Your mother is a wise woman," Dad laughed, folding his newspaper with a crisp snap. "She’s watched fifteen batches of sophomores turn into juniors, and according to her, it’s the exact moment when the ground starts shifting under everyone's feet. But you’ve got a head start, kiddo. You’ve been keeping score since the second grade."
+
+Later, while Mom was upstairs dropping off some spelling work with Mrs. Gable from downstairs, I pulled out Notebook Number Twenty-Three and flipped back through the pages from last spring. My handwriting has changed so much—it used to bounce all over the blue lines like a frightened beetle, but now it has settled into a slanted, hurried cursive that looks startlingly like Dad’s. Ten years of ink. If I stacked every single one of those black-and-white books on top of each other right now, they would probably tower higher than the kitchen toaster, a solid brick monument of ordinary days spent breathing the air of West 96th Street. Fifteen feels less like a milestone and more like the end of the second act in a movie where the projector is suddenly running just a little bit faster, and I am trying my best to read the subtitles before they flicker off the screen.
+* *
+
+### March 8, 2025 — The Sophomore Pivot
+
+The guidance counselor’s office at Stuyvesant smells permanently of old floor wax, copier toner, and mild teenage panic. Mr. Henderson didn't look up from his dual-monitor setup when I pushed the heavy oak door open, just gestured with a silver mechanical pencil toward the gray metal folding chair opposite his desk while he finished typing what looked like a master scheduling conflict for some poor junior in AP Physics. When he finally turned around, his glasses slid halfway down his nose and he gave me that practiced, institutional smile that high school counselors wear like a uniform.
+
+"All right, Alex," he said, tapping a manila folder marked with my student ID number. "Let's talk about the spring semester pivot. You’re holding a solid nine-three average, your cross-country coach says you’re turning into a reliable distance anchor, and your English teacher thinks your portfolio pieces are showing genuine maturity. Which brings us to today’s reality check: the PSAT sophomore preview and the preliminary summer roadmap."
+
+I felt a sudden, familiar twitch in my right thumb—the one that always acts up when I have to think too far ahead about things that don't exist yet. Most kids my age are obsessing over when they can get their New York State driver’s licenses, but since that requires turning sixteen, my immediate horizon is entirely academic and administrative. Dad keeps reminding me that in Manhattan, a driver’s license is basically an expensive paperweight anyway, but sitting there in Mr. Henderson’s office, the real currency of fifteen-year-old life isn't freedom on four wheels; it’s standardized test baselines, sophomore college preview seminars, and figuring out how to frame a summer job application so that working the counter at the local bookstore or assisting at a darkroom supply shop sounds like a pre-professional internship.
+
+"I’m looking at the NYU creative writing summer intensive and maybe an archival assistant gig down at the historical society," I told him, keeping my voice steady even though my palms were getting slightly damp against the legs of my jeans. 
+
+Mr. Henderson raised an eyebrow, looking genuinely impressed for a second before he slid a bright yellow brochure across the desk. "Good. Start early, follow up in writing, and don't underestimate the power of a teacher recommendation from someone who has known you since you were knee-high to a grasshopper. Your parents are both in the system, right? They know how the gears grind."
+
+They certainly do. When I walked out of the building and into the windy chill of Chambers Street, dodging the stampede of kids rushing toward the 2/3 subway entrance, I thought about Dad grading papers in his classroom and Mom planning her lesson units for PS 84. Everything in our family has always moved to the rhythm of the school bell and the academic calendar, a steady, predictable tide that has carried me from my very first notebook on West 96th Street all the way to this massive, humming science-and-math factory downtown. I reached into my backpack and touched the smooth cardboard spine of the empty notebook waiting at the bottom. Fifteen isn't about driving cars; it’s about learning how to steer the invisible machinery of your own life before someone else does it for you.
+* *
+
+### March 13, 2025 — The Final Physical Spine
+
+The package arrived from the campus bookstore yesterday afternoon, wrapped in brown butcher paper that smelled faintly of cardboard warehouse dust. When I cut the packing tape with my pocketknife and peeled back the folds, there it was: Notebook Number Twenty-Four. The final volume. The last physical composition book in the unbroken ten-year sequence that began on my sixth birthday when Mom handed me the very first one with a blue ballpoint pen and told me to write down the sound of the rain against the living room window. 
+
+I sat at my desk with the new book in my lap, feeling the slight roughness of the black-and-white marbled cover under my fingertips. It feels identical to the first one, and yet everything about the world around it has shifted on its axis. To make sure nothing is ever lost to the ether of physical decay or apartment floods, I spent the entire evening sitting at the kitchen table with my Dell laptop plugged into the wall, painstakingly scanning every single page of Notebooks Twenty-One, Twenty-Two, and Twenty-Three into high-resolution PDF archives while backing up the raw text files onto two separate SanDisk solid-state drives. One drive lives in my backpack next to my film developing kit; the other sits inside the old metal lockbox where Dad keeps his birth certificate and grandmother's immigration papers.
+
+"You're treating those pages like ancient manuscripts in the Vatican library," Mom said softly as she walked past with a mug of chamomile tea, pausing to rest her hand briefly on the back of my neck. Her fingers were warm and smelled faintly of lavender soap and chalk dust from her classroom.
+
+"They kind of are, in a weird way," I murmured, watching the scanner bar emit a pale green flash against the white paper of an entry from last November. "They're the only record of every apartment we've lived in, every friend who moved away or stayed, every time Dad burned the toast on Sunday mornings."
+
+She smiled, a quiet, knowing look that always makes me feel like she can read the invisible margins of my thoughts. "History isn't just wars and presidents, Alex. It’s the small, stubborn record of ordinary people paying attention to their own lives. Your father and I are awfully proud of the historian you’ve become."
+
+When the final scan finished humming and I safely ejected the drives, I opened Notebook Twenty-Four to the very first page. I didn't write anything profound or dramatic; I just wrote the date, the time—9:14 PM—and the temperature outside, which was hovering around thirty-eight degrees with a light mist blowing in off the Hudson. Holding the pen felt different tonight, heavier and more deliberate, like an athlete stepping onto the track for the final lap of a race he has been running since childhood. There are only a few months left of this sophomore year, and then the great unknown of junior and senior years will open up like a yawning canyon. But for tonight, the ink is wet, the digital backups are humming silently in their drives, and the black-and-white cover is clean and waiting for whatever comes next.
+* *
+
+### March 18, 2025 — Ghosts Outside the Brick Wall
+
+I had to drop off some paperwork at the neighborhood hardware store on Broadway this afternoon, which meant cutting across West 97th Street and walking directly past PS 163. It was right around three o'clock, that chaotic, high-energy hour when the school day shatters into a thousand screaming pieces and parents, grandparents, and after-school counselors flood the asphalt playground behind the iron gates. I stopped for a second near the corner, leaning my shoulder against a cold brick pillar as I watched the kindergarten classes line up by height outside the exact wooden-and-glass double doors where Mrs. Gallagher used to stand back in 2016, counting heads with a blue plastic clipboard in her hand.
+
+A little boy with an oversized backpack covered in dinosaur patches was crying because his red mitten had fallen down the storm drain, and his mother was kneeling down in the gritty slush to wipe his nose with a tissue. Watching them from across the iron fence felt like looking through the wrong end of a very long telescope. Nine years ago, I was that kid standing in that exact line, terrified of the loud city noise and desperately hoping my mom would bring apple slices in my lunchbox. Now I am fifteen, taking the subway to Stuyvesant every morning, carrying a 35mm camera around my neck like a shield, and walking past my own childhood ghosts as if they belong to a stranger whose biography I read in a library book.
+
+"Looking for someone, or just reminiscing?" 
+
+I jumped slightly and turned around to see Mr. Henderson—not my guidance counselor, but the old crossing guard who has worked that corner for as long as I can remember, a guy with a weather-beaten face and a neon orange vest that looks like it’s survived three mayoral administrations. He was leaning on his stop sign paddle, watching the stampede with a slow, toothy grin.
+
+"Just thinking about how small the doors used to look," I said, pointing toward the entrance.
+
+He let out a raspy laugh that ended in a cough. "They don't shrink, kid. You just grew right past them. I remember when you used to come out of there with your boots untied and your art projects falling out of your folder. You’re up at the big school downtown now, aren't you? My grandson’s a freshman over there. Says it’s like going to college two years too early."
+
+"It definitely feels like that sometimes," I admitted.
+
+We stood there together in silence for a minute, watching the last stragglers disappear down the steps toward the basement lockers. The city around us was doing its usual frantic afternoon dance—delivery trucks double-parked by the curb, horns blaring on Columbus Avenue, the rumble of the underground subway shaking the pavement through the soles of my sneakers. It’s strange to realize that my entire life has been lived within a ten-block radius of this school, yet every single year the perimeter expands just a little bit further until the whole island of Manhattan starts to feel like a neighborhood I used to live in. I gave the crossing guard a small wave, turned my collar up against the sharp March wind, and walked back toward the apartment on 96th Street, leaving the ghosts behind the iron fence where they belong.
+* *
+
+### March 23, 2025 — Riverside Drive Petals
+
+Spring in New York never arrives like it does in the books or the movies—it doesn't just burst into polite green blossoms overnight while birds sing cheerful melodies from manicured hedges. It arrives like a street fight between winter and the sun. Today, though, the truce finally held for a few hours. A fierce, pale-blue spring wind swept off the river, tearing through the bare branches of the elms along Riverside Drive and sending a blizzard of dark pink cherry petals dancing across the green wooden benches overlooking the George Washington Bridge.
+
+I sat on one of those benches around four o'clock with my Minolta SRT-101 resting against my ribs on its black woven strap, watching the sunlight glint off the choppy gray water of the Hudson. My cross-country coach has us doing light endurance jogs through Riverside Park twice a week now to build a base for the spring track season, and my lungs burned slightly in the best possible way—that sharp, metallic taste of cold air and exertion that reminds you your body is actually doing something real. Tessa had texted me earlier to say she was stuck at her studio downtown working on a ceramics project for her art elective, so I had an hour to myself before heading back to Apartment 4B to help Dad make dinner.
+
+I pulled Notebook Twenty-Four out of my backpack and balanced it on my knee, using my thumb to keep the pages from fluttering away in the river gusts. Writing outside is always different than writing at the desk under the buzzing fluorescent bulb of my bedroom; the ink catches the light differently, and the sentences tend to stretch out to match the width of the river instead of the narrow confines of the room. I wrote about the way the light hit the brick facade of the Soldiers' and Sailors' Monument up on 89th Street, and how the sound of the West Side Highway traffic below us always sounds like a distant ocean if you squint your eyes and ignore the sirens.
+
+"You're going to get ink all over your fingers if you don't cap that pen properly," a voice said behind me.
+
+I looked up to see an old man in a wool tweed cap walking a very old, very slow golden retriever whose muzzle was as white as sea salt. He stopped and nodded toward my notebook with a knowing smile that crinkled the corners of his eyes into deep little fans.
+
+"When I was your age," the old man said, resting his hand on the dog’s golden head, "I sat on these exact benches and wrote poetry about girls who didn't know I existed. Did any good come of it?" I asked, grinning.
+
+"None at all," he laughed, his voice sounding like dry leaves scraping across concrete. "But it kept me from jumping off the George Washington Bridge during my sophomore midterms, and that’s about all you can ask of a piece of paper."
+
+He tipped his cap and shuffled away down the path, the dog trotting slowly beside him like a loyal, shaggy shadow. I looked back down at my page, watching a single stray cherry petal land right in the middle of a sentence about the price of subway fares. I picked it up carefully by its fragile edge and pressed it flat between the pages of the notebook, closing the cover softly over its pink ghost. Fifteen is a strange, windy season, full of bright petals that blow away before you can quite catch them, but if you hold onto them right here in the dark lines of the book, they stay alive forever.
+* *
+
+### March 28, 2025 — The Newsroom Window
+
+The announcement came during fourth-period study hall while the rain was drumming a steady, frantic tattoo against the frosted glass of the Stuyvesant journalism room. Mr. Alvarez, the faculty advisor for *The Stuyvesant Spectator*, pinned the new masthead assignments to the corkboard next to the battered old coffee maker that everyone uses but nobody ever cleans. I walked over through a sea of scattered layout sheets and half-eaten granola bar wrappers, scanning the typed names until my eyes hit the bottom half of the page under the photography department section: *Senior Photo Editor (Incoming Fall 2025) — Alex Miller.*
+
+"Don't look so surprised, kid," Mr. Alvarez said, leaning over his desk with a red grease pencil behind his ear and a mug of lukewarm decaf in his hand. "You’ve spent the last year developing every roll of film in that darkroom until your fingers turned permanently purple. Somebody’s got to keep the juniors from underexposing every single shot of the homecoming game next fall."
+
+I felt a hot rush of pride climb up the back of my neck, mixed with that familiar, terrifying vertigo that always comes when someone hands me a title I’m not entirely sure I’ve earned yet. Being Photo Editor means managing the entire visual output of the paper—assigning shoots, checking negative densities, arguing with the layout editors about column widths, and spending every spare afternoon down in the basement smelling the sharp, vinegar tang of fixer and stop bath while the red safelight glows like a low ember in the dark. It’s a massive step up from being the quiet kid in the corner with a secondhand camera, and it means that next year—my junior year, the halfway point of the entire high school marathon—I will officially be one of the older kids the freshmen look at with a mixture of intimidation and curiosity.
+
+When I got home to Apartment 4B, Mom was already at the table grading spelling quizzes with a red pen, and Dad was boiling water for penne rigate while listening to a public radio broadcast about city housing costs. I dropped my backpack on the floor with a heavy thud that made the wooden planks vibrate.
+
+"You look like you just won the lottery or got sentenced to hard labor," Dad said, turning around with a wooden spoon in his hand and squinting at my face.
+
+"Senior Photo Editor," I said, pulling the printed masthead clipping out of my pocket and laying it flat on the table next to Mom’s red grading pen. "For next year. The whole department."
+
+Mom stopped her red pen mid-word, a bright, fierce smile breaking across her face as she looked up from her papers. She reached out and grabbed my hand, turning it over to inspect my thumb, which still had a faint smudge of printer’s ink near the knuckle from the paste-up session this morning. "Look at you," she whispered, her voice thick with that quiet pride that always makes me feel like I could walk across the Brooklyn Bridge on my hands if I tried. "Our boy running the newsroom."
+
+Dad walked over, wiped his hands on his kitchen towel, and clapped me hard on the shoulder. "Well, historian, it looks like your black-and-white books are getting some heavy competition from the darkroom. But I want photo credits on every front page, you understand?"
+
+Later tonight, after dinner was cleared away and the apartment finally settled into that deep, midnight hush that only happens when the city outside slows its pulse, I opened Notebook Twenty-Four at my desk. The lamp light was warm and golden, casting my shadow long and thin against the white plaster wall behind my bed. I wrote down every detail of the newsroom announcement, the smell of the developer chemicals, the sound of Mom’s laugh, and the way the future suddenly looked less like an abstract calendar date and more like a negative slowly appearing in the tray of chemicals, line by sharp, beautiful line. Fifteen is almost gone, and sixteen is waiting just around the corner, ready to put me behind the wheel of everything I’ve ever written down.
